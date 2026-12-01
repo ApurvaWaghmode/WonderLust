@@ -22,7 +22,7 @@ const User = require("./models/user.js");
 
 
 
-app.set("views", path.join(__dirname,"Views"));
+app.set("views", path.join(__dirname,"views"));
 app.set("view engine", "ejs");
 
 //middleswares
