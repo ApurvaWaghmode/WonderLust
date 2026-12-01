@@ -1,0 +1,180 @@
+<% layout('layout/boilerplate') -%>
+
+<body>
+
+    <h2>Edit Listing</h2>
+    <br>
+
+    <div class="row">
+        <div class="col-8 offset-2">
+
+            <form
+                action="/listings/<%= data._id %>?_method=PUT"
+                method="POST"
+                enctype="multipart/form-data"
+                novalidate
+                class="needs-validation"
+            >
+
+                <!-- TITLE -->
+                <div class="mb-3">
+                    <br>
+                    <label for="title" class="form-label">Title</label>
+
+                    <input
+                        value="<%= data.title %>"
+                        name="listing[title]"
+                        type="text"
+                        class="form-control"
+                        required
+                    />
+
+                    <br>
+                    <div class="valid-feedback">
+                        Title looks good!
+                    </div>
+                </div>
+
+                <br>
+
+                <!-- DESCRIPTION -->
+                <div class="mb-3">
+                    <label for="description" class="form-label">
+                        Description
+                    </label>
+
+                    <textarea
+                        rows="4"
+                        cols="20"
+                        placeholder="Description here"
+                        name="listing[description]"
+                        class="form-control"
+                        required
+                    ><%= data.description %></textarea>
+
+                    <div class="invalid-feedback">
+                        Please enter Description
+                    </div>
+                </div>
+
+                <br>
+
+                <!-- CURRENT IMAGE AND NEW IMAGE UPLOAD -->
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Current Listing Image
+                    </label>
+
+                    <br>
+
+                    <img
+                        src="<%= data.image.url %>"
+                        alt="Current Listing Image"
+                        style="width: 250px; height: 180px; object-fit: cover; border-radius: 10px;"
+                    >
+
+                    <br><br>
+
+                    <label for="image" class="form-label">
+                        Upload New Image
+                    </label>
+
+                    <input
+                        id="image"
+                        name="listing[image]"
+                        type="file"
+                        class="form-control"
+                        accept="image/*"
+                    />
+
+                </div>
+
+                <br>
+
+                <!-- PRICE AND COUNTRY -->
+                <div class="row">
+
+                    <div class="mb-3 col-md-4">
+
+                        <label for="price" class="form-label">
+                            Price
+                        </label>
+
+                        <input
+                            value="<%= data.price %>"
+                            type="number"
+                            name="listing[price]"
+                            class="form-control"
+                            required
+                        />
+
+                        <div class="invalid-feedback">
+                            Please enter valid Price
+                        </div>
+
+                    </div>
+
+                    <div class="mb-3 col-md-8">
+
+                        <label for="country" class="form-label">
+                            Country
+                        </label>
+
+                        <input
+                            value="<%= data.country %>"
+                            name="listing[country]"
+                            type="text"
+                            class="form-control"
+                            required
+                        />
+
+                        <div class="invalid-feedback">
+                            Please enter Country
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <br>
+
+                <!-- LOCATION -->
+                <div class="mb-3">
+
+                    <label for="location" class="form-label">
+                        Location
+                    </label>
+
+                    <input
+                        value="<%= data.location %>"
+                        name="listing[location]"
+                        type="text"
+                        class="form-control"
+                        required
+                    />
+
+                    <div class="invalid-feedback">
+                        Please enter Location
+                    </div>
+
+                </div>
+
+                <br>
+
+                <!-- SUBMIT BUTTON -->
+                <button
+                    class="btn btn-dark add-btn"
+                    type="submit"
+                >
+                    Edit
+                </button>
+
+                <br><br>
+
+            </form>
+
+        </div>
+    </div>
+
+</body>
