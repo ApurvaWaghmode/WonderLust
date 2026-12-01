@@ -33,7 +33,7 @@ module.exports.showListings = async (req, res) => {
         return res.redirect("/listings");
     }
 
-    res.render("Show", { data });
+    res.render("show", { data });
 };
 
 // CREATE
