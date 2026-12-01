@@ -122,6 +122,22 @@ http://localhost:3000
 - Authentication and authorization protect listing and review operations.
 - Server-side validation is implemented for user-submitted data.
 
+## 📸 Screenshots
+
+### Homepage
+![Homepage](screenshots/home_page.png)
+
+### Listing Details
+![Listing Details](screenshots/listing_details.png)
+
+### Create New Listing
+![New Listing](screenshots/new_listing.png)
+
+### Login
+![Login](screenshots/login.png)
+
+### Interactive Map
+![Map](screenshots/map.png)
 ## 👨‍💻 Author
 
 **Apurva Waghmode**
